@@ -1,0 +1,13 @@
+{
+  "users": [
+    { "id": 1, "name": "Alex", "email": "alex@mail.com", "role": "user" },
+    { "id": 2, "name": "Admin", "email": "admin@mail.com", "role": "admin" }
+  ],
+  "products": [
+    { "id": 1, "name": "Classic Beef Burger", "price": 8.99 },
+    { "id": 2, "name": "Double Bacon Burger", "price": 12.50 },
+    { "id": 3, "name": "Golden Fries", "price": 3.99 },
+    { "id": 4, "name": "Cola Zero", "price": 2.50 }
+  ],
+  "orders": []
+}

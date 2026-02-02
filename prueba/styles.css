@@ -1,0 +1,13 @@
+body {
+  background: #0f0f0f;
+}
+
+.card {
+  background: #1a1a1a;
+  border: none;
+}
+
+input, textarea {
+  background: #111 !important;
+  color: #fff !important;
+}

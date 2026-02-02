@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@mail.com",
+      "password": "1234",
+      "role": "admin"
+    },
+    {
+      "id": "7698",
+      "name": "Alex",
+      "email": "Alex@gmail.com",
+      "password": "1234",
+      "role": "visitor"
+    },
+    {
+      "id": "34b2",
+      "name": "asd",
+      "email": "asd",
+      "password": "asd",
+      "role": "visitor"
+    }
+  ],
+  "events": [
+    {
+      "id": "5588",
+      "title": "Java",
+      "date": "2026-02-02",
+      "description": "Java",
+      "ownerId": "7698"
+    },
+    {
+      "title": "Python",
+      "date": "2026-02-03",
+      "description": "Python 1",
+      "ownerId": "34b2",
+      "id": "e6ca"
+    }
+  ]
+}
